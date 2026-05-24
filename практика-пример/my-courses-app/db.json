@@ -1,0 +1,77 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "email": "teacher@test.com",
+      "password": "123",
+      "name": "Иван Петрович",
+      "role": "teacher"
+    },
+    {
+      "id": "2",
+      "email": "student@test.com",
+      "password": "123",
+      "name": "Анна Смирнова-кто такая???",
+      "role": "student"
+    },
+    {
+      "id": 1779651750177,
+      "email": "teacher2@test.com",
+      "password": "12345",
+      "name": "шамшев гнида",
+      "role": "teacher"
+    }
+  ],
+  "courses": [
+    {
+      "title": "курс23",
+      "description": "курс2",
+      "teacherId": "1",
+      "teacherName": "Иван Петрович",
+      "id": 2
+    },
+    {
+      "title": "трагвыглоыв",
+      "description": "",
+      "teacherId": "1",
+      "teacherName": "Иван Петрович",
+      "id": 3
+    },
+    {
+      "title": "цуываывс",
+      "description": "ываыв",
+      "teacherId": "1",
+      "teacherName": "Иван Петрович",
+      "id": 4
+    },
+    {
+      "title": "цуываыва",
+      "description": "ццываы",
+      "teacherId": "1",
+      "teacherName": "Иван Петрович",
+      "id": 5
+    },
+    {
+      "title": "ываыва",
+      "description": "цываыва",
+      "teacherId": "1",
+      "teacherName": "Иван Петрович",
+      "id": 6
+    },
+    {
+      "title": "уываыва",
+      "description": "выаыв",
+      "teacherId": "1",
+      "teacherName": "Иван Петрович",
+      "id": 7
+    },
+    {
+      "title": "отстой",
+      "description": "",
+      "teacherId": 1779651750177,
+      "teacherName": "шамшев гнида",
+      "id": 8
+    }
+  ],
+  "enrollments": []
+}
